@@ -8,4 +8,5 @@ La fotografía `foto.jpg` es el JPG original del expediente, idéntico byte por 
 
 La hora se muestra como 4:00 tal como consta en el expediente; confirmar a. m. o p. m. El mapa busca la dirección facilitada, no un pin verificado. No se añadió RSVP ni información no autorizada.
 
-Al publicar, sustituir el valor de og:image por la URL HTTPS absoluta de miniatura.jpg y añadir og:url con la URL definitiva.
+URL definitiva: https://victor-yael-xv.pages.dev/
+Metadatos Open Graph y Twitter configurados. Publicar los archivos en la raíz; la miniatura debe estar accesible en https://victor-yael-xv.pages.dev/miniatura.jpg.
